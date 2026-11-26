@@ -13,10 +13,6 @@ rebase_images = EXTRACT['rebase_images']
 
 def answers(root, year):
     source = root / f'历年真题+参考解答/{year}/{year}-答案.typ'
-    if not source.exists() and year in (2023, 2026):
-        # Retain one explicit answer slot for every question; never invent a
-        # reference answer or silently omit an otherwise classified paper.
-        return source, {n: '本仓库尚未收录本题参考答案。' for n in range(1, 48)}
     text = source.read_text()
     result = {}
     if year <= 2014:

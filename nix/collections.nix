@@ -8,14 +8,13 @@ let
       && 2009 <= fromYear && fromYear <= throughYear && throughYear <= 2026)
       "collection years must satisfy 2009 <= fromYear <= throughYear <= 2026";
     let
-      selectedYears = member: lib.filter (year: fromYear <= year && year <= throughYear) member.years;
-      hasQuestions = member: selectedYears member != [];
-      selectedRows = lib.filter (row: lib.any hasQuestions row.members) rows;
+      selectedYears = row: lib.filter (year: fromYear <= year && year <= throughYear) (lib.head row.members).years;
+      selectedRows = lib.filter (row: selectedYears row != []) rows;
       mkCollection = row: answers:
         let
           name = row.code + (if answers then "-answers" else "-questions");
           output = if answers then row.answer else row.question;
-          years = map toString (lib.unique (lib.concatMap selectedYears (lib.filter hasQuestions row.members)));
+          years = map toString (selectedYears row);
           src = builtins.path {
             path = root;
             name = "${name}-sources";

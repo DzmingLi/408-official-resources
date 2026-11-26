@@ -39,6 +39,7 @@ LECTURES = [
 TOPICS = {
     'principle': ('计算机系统层次结构', 3), 'binary': ('计算机系统层次结构', 1),
     'performance': ('计算机性能指标', 0),
+    'fixed_encoding': ('数制与编码', 1),
     'flags': ('运算方法和运算电路', 1),
     'unsigned': ('整数的表示和运算', 0), 'integer': ('整数的表示和运算', 1),
     'float': ('浮点数的表示和运算', 0), 'floatop': ('浮点数的表示和运算', 1),
@@ -72,14 +73,14 @@ YEAR_TOPICS = {
     2012: 'performance unsigned float endian flash replace - timing bus bus interruptio',
     2013: 'performance float integer - paging address pipeline interface - disk dma',
     2014: 'performance integer float module hazard address - bandwidth timing port interruptio',
-    2015: 'principle integer floatop write paging dram interleave timing disk port response',
+    2015: 'principle fixed_encoding floatop write paging dram interleave timing disk port response',
     2016: 'compile integer endian mapping connect address cpu hazard control timing exceptclass',
     2017: 'performance endian hierarchy address format superscalar control pipeimpl timing port interruptio',
     2018: 'binary integer float endian integer dram address flags pipeimpl timing interruptio',
     2019: 'principle integer response endian execute control hazard bandwidth disk interruptio dma',
     2020: 'cpu float endian paging address superscalar exceptclass bandwidth exceptclass interruptio dma',
     2021: 'performance integer float connect write cpu datapath bus interface response interruptio',
-    2022: 'performance integer float paging mapping module isa format compile interruptio smp',
+    2022: 'performance fixed_encoding float paging mapping module isa format compile interruptio smp',
 }
 
 EXCLUDED_COA_QUESTIONS = {

@@ -455,26 +455,26 @@ def main():
     except ValueError as error:
         parser.error(str(error))
     row = rows[0]
-    plans = {member['title']: selected[member['title']]
-             for member in row['members'] if member['title'] in selected}
-    if not plans:
+    title = row['title']
+    plan = selected.get(title)
+    if plan is None:
         parser.error('No questions match this lecture and year range')
     output = args.output.resolve()
     output.mkdir(parents=True, exist_ok=True)
     if args.answers:
         module = runpy.run_path(str(Path(__file__).with_name('extract-collection-answers.py')))
-        contents = module['outputs'](root, plans, output_root=output)
+        contents = module['outputs'](root, {title: plan}, output_root=output)
     else:
-        contents = ((target, text) for title, plan in plans.items()
-                    for target, text, _ in [render(root, title, plan, output_root=output)])
+        target, text, _ = render(root, title, plan, output_root=output)
+        contents = ((target, text),)
     for target, text in contents:
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_text(text)
     template = os.path.relpath(root / '真题分类汇编/template.typ', output)
     suffix = 'answers' if args.answers else '题目'
     lines = [f'#import "{template}": collection',
-             f'#show: collection.with(title: "{row["subject"]}真题分类汇编", subject: "{row["heading"]}", solutions: {str(args.answers).lower()})']
-    lines += [f'#include "真题分类汇编/{plan["directory"]}/{title}-{suffix}.typ"' for title, plan in plans.items()]
+             f'#show: collection.with(title: "{row["subject"]}真题分类汇编", subject: "{row["heading"]}", solutions: {str(args.answers).lower()})',
+             f'#include "真题分类汇编/{plan["directory"]}/{title}-{suffix}.typ"']
     (output / 'entry.typ').write_text('\n'.join(lines) + '\n')
 
 

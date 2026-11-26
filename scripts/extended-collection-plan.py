@@ -32,7 +32,8 @@ TOPICS = {
     'external': ('外部排序', 0), 'insert': ('直接插入排序', 0),
     'radix': ('基数排序', 0), 'shell': ('希尔排序', 0),
     'principle': ('计算机系统层次结构', 2), 'performance': ('计算机性能指标', 0),
-    'integer': ('整数的表示和运算', 1), 'float': ('浮点数的表示和运算', 0),
+    'fixed_encoding': ('数制与编码', 1), 'integer': ('整数的表示和运算', 1),
+    'float': ('浮点数的表示和运算', 0),
     'floatop': ('浮点数的表示和运算', 1), 'flags': ('运算方法和运算电路', 1),
     'multiply': ('运算方法和运算电路', 2), 'connect': ('主存储器', 2),
     'interleave': ('主存储器', 1), 'address': ('寻址方式', 0),
@@ -80,7 +81,7 @@ TOPICS = {
 YEARS = {
     2023: (
         'seq linked matrix huffman traverse shortest btree bisect hash sortanalysis quick',
-        'performance integer float connect flags address datapath hazard timing response dma',
+        'performance fixed_encoding float connect flags address datapath hazard timing response dma',
         'structure interrupt pagingos syscall state virtual schedule pagingos fileop independent',
         'overview nyquist sr mac crc nat subnet ipv6',
         'matrixgraph external paging loop software driver ftp',
