@@ -31,7 +31,7 @@ let
                 lib.elem relative [ "历年真题+参考解答" "真题分类汇编" ] || inPaper
                 || lib.elem top [ "scripts" "assets" "考试大纲" ]
               else lib.elem relative templates
-                || (top == "scripts" && lib.hasSuffix ".py" relative)
+                || ((top == "scripts" || top == "真题分类汇编") && lib.hasSuffix ".py" relative)
                 || (top == "考试大纲" && lib.hasSuffix ".org" relative)
                 || (top == "assets" && image)
                 || (inPaper && (image || lib.hasSuffix (if answers then "-答案.typ" else "/${builtins.elemAt parts 1}.typ") relative));

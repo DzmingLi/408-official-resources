@@ -17,7 +17,7 @@
 
 ** 维护真题分类
 
-分类清单位于 =scripts/extract-collections.py= 和各科 =*-collection-plan.py= 中。按现行考纲范围收录历年真题，排除记录见 [[file:真题订正.org][真题订正与注解]]。
+分类清单位于 =真题分类汇编/*-collection-plan.py= 中，提取逻辑位于 =scripts/extract-collections.py=。按现行考纲范围收录历年真题，排除记录见 [[file:真题订正.org][真题订正与注解]]。
 
 跨考点题保留完整题干，归入最后实际考查的考纲知识点。各科内部题号不得重复，已有跨科复用规则保持明确记录。题目与答案必须共用同一清单。
 
