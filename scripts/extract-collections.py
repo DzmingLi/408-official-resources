@@ -12,7 +12,6 @@ MAX_YEAR = 2026
 # actually examined topic in syllabus order, not to background/distractor terms.
 PLAN_DIR = Path(__file__).resolve().parent.parent / '真题分类汇编'
 PLANS = {}
-PLANS.update(runpy.run_path(str(PLAN_DIR / 'graph-collection-plan.py'))['PLANS'])
 CN = runpy.run_path(str(PLAN_DIR / 'cn-collection-plan.py'))
 PLANS.update(CN['PLANS'])
 EXCLUDED_NETWORK_QUESTIONS = CN['EXCLUDED_NETWORK_QUESTIONS']
