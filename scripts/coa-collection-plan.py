@@ -1,4 +1,4 @@
-"""Whole COA questions classified by the 2027 syllabus, through 2022.
+"""Whole COA questions classified by the 2027 syllabus.
 
 Only actually examined leaves count; background and distractors do not.
 Keep empty syllabus leaves in this plan, but do not publish empty lectures.
@@ -63,6 +63,8 @@ TOPICS = {
     'bus': ('总线', 0), 'bandwidth': ('总线', 1), 'timing': ('总线', 2),
     'interface': ('I／O接口（I／O控制器）', 0), 'port': ('I／O接口（I／O控制器）', 1),
     'query': ('I／O方式', 0), 'interruptio': ('I／O方式', 1), 'dma': ('I／O方式', 2),
+    'softwarehw': ('计算机系统层次结构', 2),
+    'multiply': ('运算方法和运算电路', 2),
 }
 
 # Exactly questions 12 through 22; '-' denotes an explicit exclusion below.
@@ -81,6 +83,10 @@ YEAR_TOPICS = {
     2020: 'cpu float endian paging address superscalar exceptclass bandwidth exceptclass interruptio dma',
     2021: 'performance integer float connect write cpu datapath bus interface response interruptio',
     2022: 'performance fixed_encoding float paging mapping module isa format compile interruptio smp',
+    2023: 'performance fixed_encoding float connect flags address datapath hazard timing response dma',
+    2024: 'integer execute float multiply hierarchy paging paging hazard bandwidth interruptio dma',
+    2025: 'integer float flags endian isa risc pipeimpl control bandwidth dma exceptclass',
+    2026: 'softwarehw integer floatop interleave isa execute mapping paging datapath isa interruptio',
 }
 
 EXCLUDED_COA_QUESTIONS = {
@@ -106,6 +112,10 @@ COMPOSITES = {
     2020: {43: 'control', 44: 'write'},
     2021: {43: 'cpu', 44: 'paging'},
     2022: {43: 'control', 44: 'dma'},
+    2023: {43: 'paging', 44: 'loop'},
+    2024: {43: 'control', 44: 'loop'},
+    2025: {43: 'paging', 44: 'response'},
+    2026: {43: 'loop', 44: 'control'},
 }
 
 

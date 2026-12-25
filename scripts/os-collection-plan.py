@@ -10,6 +10,8 @@ LECTURES = [
     ('操作系统发展历程', '操作系统基础', ['操作系统发展历程']),
     ('程序运行环境', '操作系统基础', ['CPU运行模式', '中断和异常的处理', '系统调用', '程序的链接与装入', '程序运行时的内存映像与地址空间']),
     ('操作系统引导', '操作系统基础', ['操作系统引导']),
+    ('操作系统结构', '操作系统基础', ['操作系统结构']),
+    ('虚拟机', '操作系统基础', ['虚拟机']),
     ('进程与线程', '进程管理', ['进程与线程的基本概念', '进程/线程的状态与转换', '线程的实现', '进程与线程的组织与控制', '进程间通信']),
     ('CPU调度与上下文切换', '进程管理', ['调度的基本概念', '调度的目标', '调度的实现', 'CPU调度算法', '多处理机调度', '上下文及其切换机制']),
     ('同步与互斥', '进程管理', ['同步与互斥的基本概念', '基本的实现方法', '锁', '信号量', '条件变量', '经典同步问题']),
@@ -52,6 +54,9 @@ TOPICS = {
     'io': ('I／O管理基础', 1), 'driver': ('I／O管理基础', 2),
     'buffer': ('设备独立软件', 0), 'independent': ('设备独立软件', 1),
     'spool': ('设备独立软件', 2), 'disk': ('外存管理', 0),
+    'mmap': ('虚拟内存管理', 4), 'vfs': ('文件系统', 2),
+    'driverinterface': ('设备独立软件', 3), 'structure': ('操作系统结构', 0),
+    'virtualmachine': ('虚拟机', 0),
 }
 
 # First ten entries correspond exactly to paper questions 23 through 32.
@@ -70,6 +75,10 @@ YEAR_TOPICS = {
     2020: 'fileop physical interrupt algorithm avoid performance process independent inode mutex',
     2021: 'mode control algorithm disk sched replace paging dirop prevent syscall',
     2022: 'history boot algorithm avoid mode state demand performance syscall driver',
+    2023: 'structure interrupt paging syscall state virtual algorithm paging fileop independent',
+    2024: 'interrupt control switch free partition thread fileop algorithm driver disk',
+    2025: 'switch virtualmachine sched replace frames vfs dirop mmap free disk',
+    2026: 'mode interrupt thread semaphore mutex paging performance paging driverinterface driver',
 }
 
 COMPOSITES = {
@@ -87,6 +96,10 @@ COMPOSITES = {
     2020: {45: 'semaphore', 46: 'demand'},
     2021: {45: 'semaphore', 46: 'disk'},
     2022: {45: 'physical', 46: 'semaphore'},
+    2023: {45: 'software', 46: 'driver'},
+    2024: {45: 'demand', 46: 'semaphore'},
+    2025: {45: 'semaphore', 46: 'driver'},
+    2026: {45: 'algorithm', 46: 'free'},
 }
 
 

@@ -64,6 +64,8 @@ TOPICS = {
     'shell': ('希尔排序', 0), 'quick': ('快速排序', 0),
     'merge': ('二路归并排序', 0), 'radix': ('基数排序', 0),
     'external': ('外部排序', 0), 'sortanalysis': ('排序算法的分析与应用', 0),
+    'seq': ('线性表的实现', 0), 'blocksearch': ('分块查找法', 0),
+    'insert': ('直接插入排序', 0),
 }
 
 # 2009 has ten DS MCQs; q11 is a COA instruction-cycle question.
@@ -82,6 +84,10 @@ YEAR_TOPICS = {
     2020: 'matrix stackqueue binstore forestorder bst graph graph graph heap btree sortanalysis',
     2021: 'linked stackqueue array forest huffman avl graph graph btree radix heap',
     2022: 'algorithm stackqueue traverse tree huffman graph graph btree hash merge sortanalysis',
+    2023: 'seq linked matrix huffman traverse graph btree bisect hash sortanalysis quick',
+    2024: 'linked stackapp traverse graph bisect kmp bst quick heap merge external',
+    2025: 'algorithm stackapp binstore forest huffman graph blocksearch btree hash sortanalysis shell',
+    2026: 'seq linked traverse forest huffman graph graph avl insert radix external',
 }
 
 COMPOSITES = {
@@ -101,6 +107,10 @@ COMPOSITES = {
     2020: {41: 'linearapp', 42: 'huffman'},
     2021: {41: 'graph', 42: 'sortanalysis'},
     2022: {41: 'bst', 42: 'sortanalysis'},
+    2023: {41: 'graph', 42: 'external'},
+    2024: {41: 'graph', 42: 'hash'},
+    2025: {41: 'linearapp', 42: 'graph'},
+    2026: {41: 'bst', 42: 'stackqueue'},
 }
 
 
